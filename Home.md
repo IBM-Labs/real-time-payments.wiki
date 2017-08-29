@@ -17,15 +17,11 @@ Emerging Technologies
 
 # Code
 
-* https://github.com/IBM/Integrate-Investment-Portfolio
+* https://github.com/IBM/..
 
 # Demo
 
-* Adding shortly
-
 # Video
-
-* N/A
 
 # Overview
 
