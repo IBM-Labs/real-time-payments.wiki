@@ -22,7 +22,7 @@ Emerging Technologies
 
 # Video
 
-# Adding shortly
+* Adding shortly
 
 
 # Overview
