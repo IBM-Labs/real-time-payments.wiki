@@ -22,6 +22,7 @@ Emerging Technologies
 
 # Video
 
+# Adding shortly
 
 
 # Overview
@@ -34,9 +35,9 @@ The Real-Time Payments app that you’ll produce in this pattern lets you send a
 
 When you have completed this pattern, you will understand how to use the Real-Time Payments service to:
 
-    Manage Participants, Tokens and Recipients
-    Initiate Payments and Payment Requests.
-    View transaction activity.
+- Manage Participants, Tokens and Recipients
+- Initiate Payments and Payment Requests.
+- View transaction activity.
 
 Note: The FTM APIs are real services hosted in Bluemix that you can test with. Other supporting systems such as the accounting system and network responses are simulated. So, some responses may differ from a full production system.
 
