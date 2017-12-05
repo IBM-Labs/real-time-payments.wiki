@@ -22,7 +22,7 @@ Emerging Technologies
 
 # Video
 
-* Adding shortly
+* https://ibm.box.com/s/qkbk3yk71a5bgbnozoomnxk3c2i2v0cx
 
 # Try the App
 
