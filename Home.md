@@ -22,7 +22,8 @@ Emerging Technologies
 
 # Video
 
-* Adding shortly
+* https://youtu.be/A8iof9poSW0
+
 
 # Try the App
 
@@ -74,7 +75,7 @@ Currently, there are different ways to transfer money but are a hassle and leave
 
 The Real-Time Payments service allows banks to provide their users with a seamless money transfer capability.  With this service, you can link your phone number or email to your bank account.  You can add recipients identified by their phone number or email.  Now, you can send or request money easily in a secure way using the Real-Time Payments service. In the [code pattern]((https://developer.ibm.com/code/patterns/)), we demonstrate a web application which simulates a banking portal providing users with a dummy savings and checking account and allowing to perform send and request transactions.  [Try it for yourself](https://staging-real-time-payments.mybluemix.net/login) and see how easily users can create recipients and send or request money to them.  
 
-The service provides developers with a [set of API calls](https://console.bluemix.net/apidocs/1152) to perform the user's requests.  Through API calls, developers can create "tokens" such as phone number or email for their accounts, can create and retrieve recipients, make payments and request payments. The code pattern show cases these api calls  through a Node.js backend, which gathers user's responses and makes the appropriate API call(s).  The front-end has been designed to be user friendly on desktop and mobile, as more users are preferring mobile to make transactions.
+The service provides developers with a [set of API calls](https://console.bluemix.net/apidocs/1152) to perform the user's requests.  Through API calls, developers can create "tokens" such as phone number or email for their accounts, can create and retrieve recipients, make payments and request payments. The code pattern show cases these api calls through a Node.js backend, which gathers user's responses and makes the appropriate API call(s).  The front-end has been designed to be user friendly on desktop and mobile, as more users are preferring mobile to make transactions.
 
 # Links
 
